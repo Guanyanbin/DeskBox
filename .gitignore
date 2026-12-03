@@ -1,0 +1,28 @@
+# Build outputs & packaged releases
+dist/
+release/
+promo/
+bin/
+obj/
+
+# Local user configs, cache & logs (never commit personal desktop layouts or sticky notes!)
+layout.json
+layout.json.bak
+layout.json.tmp
+wallpaper_blur_cache.png
+wallpaper_blur_cache.meta
+*.log
+*.user
+*.suo
+
+# Third-party binary installers & signed driver blobs (distributed in GitHub Releases, not Git source tree)
+assets/PawnIO_setup.exe
+assets/*.bin
+assets/app.ico
+assets/app_icon_512.png
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
